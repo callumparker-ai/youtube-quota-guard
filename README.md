@@ -1,5 +1,7 @@
 # YouTube quota guard
 
+[![tests](https://github.com/callumparker-ai/youtube-quota-guard/actions/workflows/tests.yml/badge.svg)](https://github.com/callumparker-ai/youtube-quota-guard/actions/workflows/tests.yml)
+
 One queue for every title and thumbnail change on a YouTube channel. Jobs propose changes, a person approves them, and the guard applies approved changes only while the day's API quota and YouTube's thumbnail limits allow, always keeping a reserve for the jobs that matter most.
 
 This is a cleaned-up, standalone version of the system that looks after my own channel. Several automated jobs work on it every day: refreshing titles and thumbnails on older videos, setting up the morning live stream and uploading replays. They all share one daily quota.
